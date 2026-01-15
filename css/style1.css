@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #1a0c0c;
+  color: #DAB8B7;
+}
+
+/* HERO / PAGE 1 */
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.313), rgba(0, 0, 0, 0.313)),
+    url('../img/bg-page1.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+/* HEADER ROW (YEAR - MONOGRAM - YEAR) */
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 70px;
+}
+
+/* YEAR */
+.year {
+  font-size: 14px;
+  letter-spacing: 3px;
+  line-height: 1.2;
+  opacity: 0.8;
+}
+
+/* MONOGRAM */
+.monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.monogram img {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  opacity: 0.95;
+}
+ 
+/* TITLE */
+.title-wrapper {
+  position: relative;
+  display: inline-block; /* wajib! biar wrap ukuran teks */
+  margin-bottom: 100px;
+}
+
+
+
+/* huruf a */
+.title-small {
+  font-family: 'Great Vibes', cursive;
+  font-size: 45px;
+  color: #DAB8B7;
+  
+  position: absolute;
+  top: -42px;   /* naik */
+  left: -2px;  /* ke kiri */
+  z-index: 10;
+}
+
+
+.title-main {
+  font-family: 'Cinzel', serif;
+  font-weight: 400;
+  font-size: 96px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+
+  position: relative;
+  z-index: 1;
+}
+
+
+
+/* QUOTE */
+.quote {
+  margin-top: 70px;
+  font-size: 14px;
+  line-height: 1.8;
+  opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .header-row {
+    gap: 16px;
+  }
+
+  .monogram img {
+    width: 120px;
+  }
+
+  .title-main {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,25 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+/* WRAPPER SLIDE */
+.wrapper {
+  height: 100svh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+/* SETIAP PAGE */
+.page {
+  min-height: 100svh;
+  scroll-snap-align: start;
+  position: relative;
+}

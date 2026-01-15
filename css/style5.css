@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+}
+
+/* PAGE 5 */
+.page-5 {
+  position: relative;
+  min-height: 100svh;
+  padding: 48px 24px 80px;
+  background: linear-gradient(
+    180deg,
+       #DAB8B7 0%,
+    #DAB8B7 65%,
+    #320A0A 90%,
+    #320A0A 100%
+
+  );
+  overflow: hidden;
+}
+
+/* CONTENT */
+.rsvp-content {
+  max-width: 420px;
+  margin: auto;
+  text-align: center;
+  color: #4a1e1e;
+  position: relative;
+  z-index: 2;
+}
+
+/* TITLE */
+.rsvp-title {
+  font-family: "Great Vibes", cursive;
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* DESCRIPTION */
+.rsvp-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  opacity: 0.85;
+}
+
+/* FORM */
+.rsvp-form {
+  background: #3a0a0a;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+/* INPUT & SELECT DISAMAKAN */
+.rsvp-form input,
+.rsvp-form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #ffffff;
+  color: #333;
+}
+
+/* placeholder feel */
+.rsvp-form select:invalid {
+  color: #888;
+}
+
+/* hilangkan margin terakhir */
+.rsvp-form input:last-child {
+  margin-bottom: 0;
+}
+
+/* SELECT khusus */
+.rsvp-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+
+  /* arrow dropdown */
+  background-image: url("img/arrow-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px;
+}
+
+
+/* BUTTERFLY */
+.butterfly-img {
+  position: absolute;
+  top: 110px;
+  right: 24px;
+  width: 70px;
+  z-index: 3;
+}
+
+/* RIBBON */
+.ribbon-img {
+  position: absolute;
+  bottom: 200px;
+  left: 24px;
+  width: 100px;
+  z-index: 1;
+  opacity: 0.9;
+}
